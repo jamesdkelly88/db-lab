@@ -1,6 +1,6 @@
 services:
   whodb:
-    image: clidey/whodb:0.140.0
+    image: clidey/whodb:0.142.0
     container_name: whodb
     labels:
       - homepage.group=Web Interfaces
